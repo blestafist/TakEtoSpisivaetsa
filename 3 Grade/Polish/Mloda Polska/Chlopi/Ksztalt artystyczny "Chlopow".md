@@ -1,0 +1,132 @@
+Kształt atrystyczny *Chłopów* Władysława Stanisława Reymonta opiera się na połączeniu realizmu z młodopolskim synkretyzmem sztuk, co przyniosło autorowi Nagrodę Nobla w 1924r. Struktura powieści przypomina precyzyjny algorytm, w którym czas akcji oraz losy bohaterów są ściśle podporządkowane cyklowi natury i kalendarzowi liturgicznemu. 
+
+1. Kompozycja i czas akcji (System cykliczny)
+	- Podział na cztery tomy odpowiada czterem porom roku (Jesień, Zima, Wiosna, Lato), tworząc zamknięty, powtarzalny cykl biologiczny i egzystencjalny
+	- Trzy porządki czasowe splatają się ze sobą w fabule, obejmując czas przyrodniczy (rytm zasiewów i zbiorów), czas liturgiczny (święta kościelne wyznaczające dni wolne i obrzędy) oraz czas fabularny (konkretne wydarzenia w życiu Borynów i mieszkańców Lipiec). Brak klasycznej puenty podkreśla ciągłość życia wsi, ponieważ powieść kończy się w momencie, gdy przyroda przygotowuje się do kolejnego cyklu wegetacyjnego. 
+2. Trzy typy narracji (Wieloperspeltywność)
+	- Narrator wszechwiedzący (młodopolski) posługuje się poetyckim, zrytmizowanym językiem i odpowiada za plastyczne opisy przyrody oraz głębokie stany emocjonalne bohaterów. Narrator wiejski (gawędziarz) jest jednym z mieszkańców Lipiec, używa gwary i komentuje wydarzenia z perspektywy wspólnoty, oceniając postępki sąsiadów według wiejskiego kodeksu moralnego.
+	- Narrator realistyczny (obiektywny) relacjonuje przebieg codziennych prac polowych, obrzędów i realiów społecznych z niemal dokumentalną dokładnością. 
+3. Język utworu (Stylizacja gwarowa)
+	- Dialektyzacja polega na wykorzystaniu słownictwa i składni z różnych regionów Polski (m.in z okolic Łowicza i Wielkopolski), dzięki czemu język jest zrozumiały dla każdego czytelnika, a jednocześnie brzmi autentycznie. 
+	- Język poetyczki pojawia się w opisach przyrody, gdzie autor stosuje liczne animizacje, personifikacje oraz synestezję (łączenie wrażeń zmysłowych, np. barwy z dźwiękiem). Przysłowia i porzekadła pełnią funkcję ludowej filozofii życiowej, która tłumaczy prawa rządzące światem i relacjami międzyludzkimi. 
+4. Synkretyzm i nawiązania do sztuki
+	- Impresjonizm widoczny jest w sposobie ukazywania krajobrazu poprzez grę świateł, cieni i dynamicznie zmieniających się braw w zależności od pory dnia i roku
+	- Naturalizm ujawnia się w bezkompromisowym ukazywaniu biologizmu ludzkiej egzystencji, chorób, starości (np. śmierć Kuby, agonii Macieja Boryny) oraz instynktownej walki o ziemię i przetrwanie.  
+	- Realizm przejawia się w wiernym odwzorowaniu obyczajowości, hierarchii społecznej wsi oraz szczegółowych opisach tradycyjnych obrzędów (wesele Boryny, Boże Narodzenie, Wielkanoc).  
+	- Symbolizm nadaje codziennym czynnościom wymiar uniwersalny i sakralny, czego najlepszym przykładem jest scena śmierci Macieja Boryny jako symbolicznego siewcy.  
+5. Epopeja chłopska – cechy gatunkowe
+
+| Cecha Epopei                  | Realizacja w *Chłopach*                                                                    |
+| ----------------------------- | ------------------------------------------------------------------------------------------ |
+| Bohater zbiorowy              | Cała gromada wiejska z Lipiec ukazana na tle ważnych wydarzeń i konfliktów                 |
+| Przełomowy moment historyczny | Kształtowanie się światomości narodowej i społecznej chłopów po uwłaszczeniu (bitwa o las) |
+| Realistyczne tło obyczajowe   | Szczegółowe opisy prac, świąt, strojów, potraw oraz codziennego życia mieszkańców wsi      |
+| Podniosły, patetyczny styl    | Sakralizacja pracy na roli i przyrody, podniesienie chłopskiego losu do rangi mitu         |
+
+Kształt artystyczny pierwszego tomu Chłopów "Jesien" opiera się na połączeniu realizmu obyczajowego z młodopolską poetyzacją, gdzie życie wsi zostało wpisane w nadrzędny rytm przyrody i tradycji. W ujęciu systemowym pierwszy tom pełni funkcję ekspozycji, inicjując główne konflikty (spór o ziemię, las oraz relacje w rodzinie Borynów) na tle jesiennych prac i obrzędów.  
+
+
+6. Czas i kompozycja tomu *Jesień*
+	- Czas przyrodniczy wyznacza rytm egzystencji bohaterów poprzez jesienne prace polowe, takie jak wykopki, orka, siew ozimin czy kiszenie kapusty.  
+	- Czas liturgiczny porządkuje kalendarz świąt i dni wolnych, prowadząc akcję od wczesnej jesieni aż po Dzień Zaduszny, który staje się kulminacją refleksji o przemijaniu.
+	- Kompuzycja otwarta tomu polega na zawieszeniu wątków w punkcie kulminacyjnym, jakim jest huczne wesele Macieja Boryny i Jagny zderzone z tragiczną śmiercią parobka Kuby Sochu w stajni
+7. Trzy typy narracji w *Jeseni*
+	- Narrator młodopolski (wszechwiedzący) opisuje krajobraz lipiecki językim poetyckim, nadając przyrodzie wymiar sakralny i kosmiczny (np. otwierający powieść opis wykopków). Narrator wiejski (gawędziarz) przemawia głosem członka gromady, stostując gwarę oraz ludową mądrość do komentowania plotek o zaręczynach Boryny czy sporze o las. Narrator realistyczny (obiektywny) z kronikarską dokładnością rejestuje przebieg wydarzeń społecznych, takich jak rozprawa w sądzie gminnym, jarmark w Tymowie czy obrzęd oczepin. 
+8. Stylizacja językowa
+	- Dialektyzacja (stylizacja gwarowa) wykorzystuje autentyczne cechy gwarowe (m.in słownictwo, składnię, zgrubienia), zachowując jednak pełną zrozumiałość tekstu dla czytelnika spoza regionu.  
+	- Język poetycki i zrytmizowany dominuje w opisach natury, gdzie nagromadzenie animizacji, personifikacji oraz synestezji (łączenie barwy, dźwięku i zapachu) upodabnia prozę do poematu.  
+	- Zróżnicowanie języka postaci pozwala określić status społeczny i charakter bohaterów, na przykład patetyczny styl księdza kontrastuje z rubasznym, gwarowym językiem chłopów. 
+9. Synkretyzm prądów artystycznych w t. I
+	- Realizm widoczny jest w wiernym odtworzeniu struktury majątkowej wsi (podział na bogaczy, średniaków i komorników) oraz precyzyjnym zapisie zwyczajów (swaty, zmówiny, wesele).
+	- Naturalizm ujawnia się w bezkompromisowym ukazaniu biologizmu życia, ciężkiej fizycznej pracy, biedy (los Agaty) oraz drastycznego opisu amputacji nogi i śmierci Kuby.  
+	- Impresjonizm kształtuje opisy jesiennej przyrody poprzez uchwycenie zmienności światła, mgieł, barw liści oraz ulotnych nastrojów towarzyszących zmianom pogody.  
+	- Symbolizm nadaje codziennym czynnościom głębsze znaczenie, czego przykładem jest motyw ziemi jako żywicielki oraz zderzenie zabawy weselnej z samotną śmiercią w stajni.  
+10. Elementy epopei w tomie *Jesień*
+
+| Cecha epopei                | Realizacja w I tomie (*Jesień*)                                                                                            |
+| :-------------------------- | :------------------------------------------------------------------------------------------------------------------------- |
+| Bohater zbiorowy            | Gromada lipiecka ukazana podczas wspólnych prac (kopanie ziemniaków, szatkowanie kapusty) oraz wydarzeń (jarmark, wesele). |
+| Szeroka panorama obyczajowa | Szczegółowe opisy rytuałów wiejskich, takich jak zmówiny, wesele Boryny i Jagny czy obchody Zaduszek                       |
+| Podniosły, patetyczny styl  | Sakralizacja codziennej pracy na roli oraz uroczyste, niemal rytualne ukazywanie więzi człowieka z ziemią                  |
+| Ważny konflikt społeczny    | Narastający spór wsi z dworem o prawa do lasu oraz wewnętrzne konflikty majątkowe w rodzinie Borynów                       |
+Kluczowe sceny i postaci pierwszego tomu Chłopów (Jesień) tworzą spójny system powiązań, w którym los jednostki jest ściśle zależny od posiadanej ziemi, pozycji w gromadzie oraz praw natury. W tym ujęciu pierwsze rozdziały powieści definiują główne wektory konfliktów, które napędzają całą dalszą fabułę utworu
+
+11. Analiza kluczowych scen z tomu *Jesien*
+	- Scena wykopków (Rodział I)
+		- Funkcja: Stanowi otwarcie powieści, które od razu wprowadza czytelnika w rytm pracy i cykliczność natury.  
+		- Kształt artystyczny: Łączy realizm (dokładny opis zbioru ziemniaków) z młodopolską poetyzacją i impresjonizmem (gra świateł, złote barwy jesieni).  
+		- Znaczenie: Praca na roli zostaje tu usakralizowana (ukazana jako święty obowiązek), a ziemia jawi się jako potężna siła, której podporządkowany jest każdy mieszkaniec Lipiec.  
+	- Sąd gminny i spór o las (Rozdziały IV i VII)  
+		- Funkcja: Ukazuje mechanizmy władzy, relacje między wsią a dworem oraz wewnętrzne
+		- Kształt artystyczny: Dominuje tu narracja realistyczna i gawędziarska, odająca żywy, pełen emocji i gwary język chłopów
+		- Znaczenie: Zapowiada główny konflikt społeczny powieści (walka o serwituty, czyli prawo do wyrębu lasu) oraz obnaża interesowność bogatych gospodarzy
+	- Wesele Macieja Boryny i Jagny (Rodziały XI-XII)
+		- Funkcja: Jest punktem kulminacyjnym tomu, ukazującym bogactwo ludowej kultury, obrzędowości i hierarchię społeczną wsi
+		- Kształt artystyczny: Wykorzystuje synkretyzm sztuk (połączenie obrazu, dynamicznego tańca, muzyki i przyśpiewek) oraz pełną rozmachu stylizację gwarową
+		- Znaczenie: Demonstuje potęgę majątkową Macieja Boryny, ale jednocześnie sygnalizuje nadchodzący dramat, wynikający z niedopasowania wiekowego małżonków i zakazanej miłości Antka do macochy
+	- Śmierć Kuby Sochy w stajni (Rodział XII)
+		- Funkcja: Stanowi drastyczny kontrapunkt dla roztańczonego, pełnego przepychu wesela gospodarza
+		- Kształt artystyczny: Zrealizowana w konwencji skrajego naturalizmu (szczegółowy opis samodzielnej amputacji nogi siekierą, bólu i agonii) przełamanego symbolizmem (wizja Jezusa witającego parobka).
+		- Znaczenie: Ukazuje bezwzględnośc wiejskiej hierarchii (parobek umiera w samotności tuż obok bawiących się gospodarzy) oraz glęboką, prostą religijność najuboższych warst społecznych
+12. Charakterystyka głównych bohaterów w tomie *Jesień*
+
+| Bohater           | Status i pozycja w tomie I                                   | Głowne cechy i motywacje w *Jesieni*                                                                                                                                                                |
+| ----------------- | ------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Maciej Boryna     | Najbogatszy gospodarz w Lipcach, wdowiec, ojciec Antka       | Stanowczy, dumny i przywiązany do ziemi. Traktuje ożonek z młodą Jagną jako dowód swojej siły życiowej i prestiżu. Odmawia zapisania ziemi dzieciom, by nie stracić władzy.                         |
+| Antek Boryna      | Najstarszy syn Macieja, mąż Hanki, ojciec dwójga dzieci      | Porywczy, zbuntowany i namiętny. Konfliktuje się z ojcem o podział majątku, a jednocześnie ulega destrukcyjnemu, gwałtownemu uczuciu do Jagny                                                       |
+| Jagna Paczesiówna | Najpiękniejsza dziewczyna we wsi, córka zamożnej Dominikowej | Bierna, zmysłowa i wrażliwa na piękno. Nie angażuje się w codzienne prace gospodarskie. Godzi się na ślub ze starszym Maciejem pod presją matki i dla majątku, hcoć kocha Antka                     |
+| Hanka Borynowa    | Żona Antka, pochodzi z biednej rodziny Byliców               | W pierwszym tomie zahukana, uległa i łękliwa. Cierpi z powodu biedy, pogardy ze strony teścia oraz zdrady męża, ale z czasem zaczyna budzić się w niej wola walki o byt dzieci                      |
+| Kuba Socha        | Parobek u Macieja Boryny, były powstaniec styczniowy.        | Pokorny, pracowity i bezgranicznie oddany zwierzętom. Reprezentuje najniższą warstwę wiejską. Jego postrzał przez borowego podczas kłusownictwa prowadzi do tragicznej śmierci w noc weselną Boryny |
+Analiza wybranych fragmentów pierwszego tomu *Chłopów* (*Jesień*) pozwala precyzyjnie rozpoznać trzy typy narracji oraz przypisane im środki językowe. W ujęciu analitycznym styl każdego wyimka pełni w utworze określoną funkcję, budując zarówno realistyczny obraz wsi, jak i młodopolską symbolikę.  
+  
+13. Narrator młodopolski (wszechwiedzący) – poetyzacja przyrody
+*„A słońce podnosiło się coraz wyżej, rozlewało się po świecie jak złota powódź, zalewało pola, bory, łąki, aż wszystko drżało w tym blasku, mieniło się, grało tysiącem barw i cieni...”*
+(Rozdział I – opis jesiennego poranka przy wykopkach)  
+  
+13.1. 
+- Typ narracji: Narrator wszechwiedzący, posługujący się podniosłym, poetyckim stylem Młodej Polski.  
+- Środki stylistyczne:  
+	- Porównanie: *„jak złota powódź”* – hiperbolizuje zjawisko przyrodnicze, nadając mu monumentalny, niemal kosmiczny wymiar.
+	- Animizacja i personifikacja: *„słońce podnosiło się”*, *„wszystko drżało”*, *„grało”* – ożywia naturę, czyniąc ją aktywnym bohaterem wydarzeń.  
+	- Synestezja i impresjonizm: Połączenie wrażeń wzrokowych („złota powódź”, „tysiącem barw i cieni”) z ruchem i dźwiękiem („grało”), co oddaje ulotność i zmienność krajobrazu.  
+- Funkcja w tekście: Nadaje codziennej pracy na roli wymiar sakralny i buduje nastrój zachwytu nad potęgą natury.  
+
+13.2. Narrator wiejski (gawędziarz) – perspektywa gromady
+*„A bo to mało się nagadali po chałupach, że stary Boryna na Jagnę Paczesiówne zęby ostrzy?*
+Ludzie aż się za boki brali ze śmiechu, bo gdzież to dziadowi nad grobem do takiej młódki, co to jak malowana lala...” (Rozdział V – komentarz o planach matrymonialnych Macieja)  
+- Typ narracji: Narrator należący do społeczności Lipiec (gawędziarz), utożsamiający się z opinią ogółu i posługujący się językiem mówionym.  
+- Środki stylistyczne:  
+	- Stylizacja gwarowa (dialektyzacja): Użycie słownictwa potocznego i regionalnego (*„chałupy”*, *„młódka”*, *„nagadali”*), które uwiarygadnia perspektywę mieszkańca wsi.
+	- Związki frazeologiczne i kolokwializmy: "ostrzyć zęby", "brać się za boki ze śmiechu", "dziad nad grobem" - nadają wypowiedzi dynamikę, dosadność i humor.
+	- Pytanie retoryczne: "A bo to mało się nagadali..." - angażuje odbiorcę i tworzy iluzję bezpośredniej rozmowy przy wiejskiej drodze.
+	- Funkcja w tekście: Ujawnia wiejski kodesk moralny, obnaża plotkarstwo gromady oraz tłumaczy motywacje bohaterów przez pryzmat ludowej mentalności
+
+13.3. Narrator realistyczny (obiektywny) – relacja obyczajowa
+*„Po oczepinach, skoro tylko drużbowie wynieśli pannę młodą ze środka izby, muzyka rżnęła od ucha oberka, a Boryna pierwszy ruszył w tany, ciężko przytupując podkutymi butami, aż podłoga dudniła pod nogami...”* (Rozdział XII – wesele Macieja i Jagny)  
+- Typ narracji: Narrator obiektywny, pełniący rolę kronikarza i etnografa, który z dystansem rejestruje przebieg wydarzeń.
+- Środki stylistyczne:
+	- Czasowniki dynamiczne: *„wynieśli”*, *„rżnęła”*, *„ruszył”*, *„przytupując”* – oddają szybkie tempo akcji i żywiołowość zabawy weselnej.  
+	- Onomatopeje (wyrazy dźwiękonaśladowcze): *„dudniła”*, *„rżnęła”* – pozwalają czytelnikowi niemal usłyszeć głośną muzykę i rytmiczne uderzenia butów o deski.  
+	- Realistyczne detale: *„oczepiny”*, *„drużbowie”*, *„podkute buty”* – precyzyjnie dokumentują kulturę materialną i obrzędową chłopów z końca XIX wieku.  
+- Funkcja w tekście: Buduje wiarygodny obraz obyczajowości wiejskiej oraz kontrastuje żywiołową radość wesela z rozgrywającą się w tym samym czasie tragedią w stajni.
+
+13.4. Narrator naturalistyczny – obraz cierpienia i śmierci
+*„Kuba zacisnął zęby, aż mu szczęki zgrzytnęły, przyłożył ostrze siekiery tuż nad kolanem i z całej mocy uderzył obuchem... Krew chlusnęła ciemną strugą na słomę, a on zwalił się bez ducha na ziemię...”* (Rozdział XII – śmierć Kuby w stajni)  
+- Typ narracji:Narrator stosujący konwencję naturalistyczną, skupiony na fizjologii, bólu i biologicznej stronie ludzkiej egzystencji.  
+- Środki stylistyczne:  
+	- Dosadna, pozbawiona upiększeń leksyka: *„ostrze siekiery”*, *„krew chlusnęła”*, *„ciemna struga”*, *„zwalił się bez ducha”* – wywołuje wstrząs estetyczny i podkreśla brutalność sytuacji.  
+	- Nagromadzenie szczegółów anatomicznych i fizjologicznych: *„szczęki zgrzytnęły”*, *„tuż nad kolanem”* – maksymalnie zbliża perspektywę do cierpiącego ciała.  
+	- Kontrast kompozycyjny: Zestawienie ciemnej, brudnej stajni i krwawej agonii z dobiegającymi zza ściany dźwiękami weselnej kapeli.
+- Funkcja w tekście: Demaskuje bezwzględność struktury społecznej wsi, w której życie parobka ma mniejszą wartość niż majątek czy zabawa gospodarzy.
+
+
+Przyroda i obyczajowość w pierwszym tomie *Chłopów* Władysława Stanisława Reymonta pełnią funkcję nadrzędnego systemu regulującego życie gromady lipieckiej, determinując rytm pracy, hierarchię społeczną oraz losy poszczególnych bohaterów. W ujęciu maturalnym problem ten pozwala wykazać, jak autor połączył młodopolską sakralizację natury z realistycznym zapisem ludowej tradycji.  
+
+
+---
+
+  
+**Temat wypracowania:**  
+> *Jaką funkcję pełnią przyroda i obyczajowość w kształtowaniu życia jednostki oraz wspólnoty? Omów zagadnienie na podstawie I tomu Chłopów (Jesień) Władysława Stanisława Reymonta oraz wybranego tekstu kultury.*  
+  
+1. **Wstęp**
