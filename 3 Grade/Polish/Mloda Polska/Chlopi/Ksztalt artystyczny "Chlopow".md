@@ -129,4 +129,21 @@ Przyroda i obyczajowość w pierwszym tomie *Chłopów* Władysława Stanisława
 **Temat wypracowania:**  
 > *Jaką funkcję pełnią przyroda i obyczajowość w kształtowaniu życia jednostki oraz wspólnoty? Omów zagadnienie na podstawie I tomu Chłopów (Jesień) Władysława Stanisława Reymonta oraz wybranego tekstu kultury.*  
   
-1. **Wstęp**
+1. Wstęp
+	- Wprowadzenie ogólne: Zwrócenie uwagi na silną więź człowieka z naturą i tradycją w literaturze przełomu XIX i XX wieku (młodopolska fascynacja ludowością i panteizmem).  
+	- Prezentacja lektury: Wskazanie na I tom _Chłopów_ (_Jesień_), w którym Reymont ukazuje wieś Lipce jako zamknięty mikrokosmos rządzony odwiecznymi prawami.  
+	- Teza: W pierwszym tomie _Chłopów_ przyroda oraz obyczajowość wyznaczają nienaruszalny porządek egzystencji, spajają wspólnotę wiejską, ale jednocześnie ograniczają wolność jednostki i bezwzględnie podporządkowują ją interesom gromady.
+2. Rozwinięcie
+	- Przyroda jako nadrzędny regulator czasu i sakralna siła (Argument 1)
+	* Wprowadzenie do argumentu: Przyroda w *Jesieni* nie jest jedynie tłem wydarzeń, lecz głównym bohaterem dyktującym rytm ludzkiego życia.  
+	* Analiza przykładów z *Jesieni*:  
+		* Scena wykopków (Rozdział I): Jesienne prace polowe ukazane zostają jako święty obrzęd. Młodopolski narrator stosuje impresjonistyczne opisy światła i barw, sakralizując ziemię jako żywicielkę.  
+		* Cykliczność natury: Zmiany pogody (słota, pierwsze przymrozki) bezpośrednio wpływają na nastroje mieszkańców oraz wymuszają konkretne działania (siew ozimin, zbiór kapusty).  
+* Wniosek cząstkowy: Natura narzuca chłopom surową dyscyplinę pracy, czyniąc z niej najwyższą wartość moralną i religijną.  
+  
+1. Obyczajowość jako spoiwo wspólnoty i narzędzie kontroli społecznej (Argument 2)
+	- Wprowadzenie do argumentu: Tradycja, rytuały i kalendarz liturgiczny integrują mieszkańców Lipiec, ale też narzucają im sztywne ramy zachowań.  
+- Analiza przykładów z _Jesieni_:  
+	- Wspólne prace i obrzędy (szatkowanie kapusty, Zaduszki): Zbiorowe czynności budują poczucie przynależności i solidarności sąsiedzkiej, a pamięć o zmarłych łączy pokolenia.  
+	- Swaty, zmówiny i wesele Macieja z Jagną (Rozdziały IX–XII): Obrzędowość małżeńska obnaża materializm i hierarchiczność wsi. Małżeństwo jest tu kontraktem majątkowym, a nie wyborem serca, czemu bezwolnie ulega Jagna.  
+	- Kontrast wesela ze śmiercią Kuby: Obyczajowa radość gospodarzy zostaje brutalnie zderzona z samotną, naturalistyczną śmiercią parobka w stajni, co dowodzi bezwzględności wiejskiej struktury społecznej.
