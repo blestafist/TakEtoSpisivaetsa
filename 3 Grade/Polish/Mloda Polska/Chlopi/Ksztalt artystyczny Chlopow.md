@@ -57,7 +57,7 @@ Kluczowe sceny i postaci pierwszego tomu Chłopów (Jesień) tworzą spójny sys
 		- Kształt artystyczny: Łączy realizm (dokładny opis zbioru ziemniaków) z młodopolską poetyzacją i impresjonizmem (gra świateł, złote barwy jesieni).  
 		- Znaczenie: Praca na roli zostaje tu usakralizowana (ukazana jako święty obowiązek), a ziemia jawi się jako potężna siła, której podporządkowany jest każdy mieszkaniec Lipiec.  
 	- Sąd gminny i spór o las (Rozdziały IV i VII)  
-		- Funkcja: Ukazuje mechanizmy władzy, relacje między wsią a dworem oraz wewnętrzne
+		- Funkcja: Ukazuje mechanizmy władzy, relacje między wsią a dworem oraz wewnętrzne podziały majątkowe w gromadzie.
 		- Kształt artystyczny: Dominuje tu narracja realistyczna i gawędziarska, odająca żywy, pełen emocji i gwary język chłopów
 		- Znaczenie: Zapowiada główny konflikt społeczny powieści (walka o serwituty, czyli prawo do wyrębu lasu) oraz obnaża interesowność bogatych gospodarzy
 	- Wesele Macieja Boryny i Jagny (Rodziały XI-XII)
@@ -147,3 +147,86 @@ Przyroda i obyczajowość w pierwszym tomie *Chłopów* Władysława Stanisława
 	- Wspólne prace i obrzędy (szatkowanie kapusty, Zaduszki): Zbiorowe czynności budują poczucie przynależności i solidarności sąsiedzkiej, a pamięć o zmarłych łączy pokolenia.  
 	- Swaty, zmówiny i wesele Macieja z Jagną (Rozdziały IX–XII): Obrzędowość małżeńska obnaża materializm i hierarchiczność wsi. Małżeństwo jest tu kontraktem majątkowym, a nie wyborem serca, czemu bezwolnie ulega Jagna.  
 	- Kontrast wesela ze śmiercią Kuby: Obyczajowa radość gospodarzy zostaje brutalnie zderzona z samotną, naturalistyczną śmiercią parobka w stajni, co dowodzi bezwzględności wiejskiej struktury społecznej.
+	- Wniosek cząstkowy: Obyczajowość gwarantuje przetrwanie i stabilność gromady, lecz odbiera jednostce prawo do indywidualizmu i osobistego szczęścia.
+
+3. Kontekst literacki – potwierdzenie tezy na innym tekście kultury (Argument 3)
+	- Wybór kontekstu: Wesele Stanisława Wyspiańskiego (dramat młodopolski).
+	- Analiza porównawcza: Podobnie jak u Reymonta, obrzęd wiejskiego wesela staje się u Wyspiańskiego pretekstem do ukazania głębokich podziałów społecznych oraz przywiązania chłopów do tradycji i ziemi (np. postać Czepca). W obu utworach ludowy rytuał skrywa narastające konflikty wewnętrzne.
+	- (Alternatywny kontekst: „Pan Tadeusz” Adama Mickiewicza – przyroda i staropolska obyczajowość w Soplicowie również wyznaczają rytm życia wspólnoty, choć w ujęciu idyllistycznym, pozbawionym naturalistycznego dramatyzmu Reymonta).
+
+4. Zakończenie
+	- Podsumowanie argumentów: Zestawienie wniosków dotyczących roli natury (czas przyrodniczy i sakralizacja pracy) oraz obyczaju (integracja gromady przy jednoczesnym zniewoleniu jednostki).
+	- Refleksja końcowa (potwierdzenie tezy): Reymont w tomie Jesień dowodzi, że chłopska egzystencja jest nierozerwalnie wpisana w odwieczny porządek natury i tradycji, który daje człowiekowi poczucie sensu, ale wymaga od niego pełnego podporządkowania.
+
+## Przykladowa rozprawka
+
+...gotowy wstęp oraz pełny akapit argumentacyjny (dotyczący funkcji obyczajowości), napisane zgodnie z kryteriami egzaminu maturalnego z języka polskiego (poziom podstawowy).
+
+Wstęp (wprowadzenie + teza)
+
+Człowiek od zarania dziejów poszukiwał w otaczającym go świecie stałych punktów odniesienia, które nadawałyby sens jego codziennej egzystencji. W kulturze przełomu XIX i XX wieku, zafascynowanej ludowością i pierwotną więzią z naturą, szczególną uwagę poświęcono społecznościom wiejskim, żyjącym z dala od zgiełku nowoczesnych miast. Doskonałym przykładem takiego ujęcia jest pierwszy tom powieści Chłopi (Jesień) Władysława Stanisława Reymonta, w którym podłowicka wieś Lipce jawi się jako zamknięty, samowystarczalny mikrokosmos. W utworze tym przyroda oraz głęboko zakorzeniona obyczajowość nie stanowią jedynie malowniczego tła dla wydarzeń, lecz pełnią funkcję nadrzędnego systemu regulującego życie gromady – z jednej strony zapewniają wspólnocie stabilność i poczucie tożsamości, z drugiej zaś bezwzględnie ograniczają wolność jednostki, podporządkowując jej los zbiorowym normom i odwiecznym prawom natury.
+
+Rozwinięcie – pełny akapit argumentacyjny (funkcja obyczajowości)
+
+W pierwszym tomie Chłopów obyczajowość oraz rytuały wyznaczane przez kalendarz liturgiczny pełnią funkcję głównego spoiwa gromady, ale jednocześnie stają się narzędziem surowej kontroli społecznej. Doskonale ilustrują to opisane w Jesieni obrzędy związane z zawarciem małżeństwa – od swatów i zmówin aż po huczne wesele najbogatszego gospodarza we wsi, Macieja Boryny, z młodą Jagną Paczesiówną. Realistyczny, niemal etnograficzny zapis tradycyjnych rytuałów, takich jak błogosławieństwo czy oczepiny, pokazuje, jak silnie kultura ludowa integruje mieszkańców Lipiec i nadaje doniosłość przełomowym momentom ludzkiego życia. Jednocześnie jednak Reymont obnaża bezwzględny mechanizm wpisany w ten obyczaj: małżeństwo na wsi nie jest wynikiem indywidualnego wyboru czy uczucia, lecz chłodnym kontraktem majątkowym, mającym pomnożyć ziemię i prestiż rodu. Jagna, ulegając presji matki oraz oczekiwaniom gromady, zostaje pozbawiona prawa do decydowania o własnym losie, co staje się zarzewiem przyszłego dramatu. Co więcej, kulminacyjny moment tomu, w którym pełna przepychu zabawa weselna zostaje skontrastowana z samotną, naturalistyczną śmiercią parobka Kuby Sochy w stajni, dowodzi bezduszności wiejskiej hierarchii. Obyczajowość w Jesieni okazuje się zatem siłą ambiwalentną: gwarantuje trwanie i porządek całej społeczności, lecz wymaga od jednostki pełnego podporządkowania i odbiera jej prawo do osobistego szczęścia.
+
+Dlaczego ten wzór spełnia wymogi maturalne?
+- Klarowna teza we wstępie: Jasno odpowiada na problem zawarty w temacie i zapowiada dwutorową analizę (funkcja stabilizująca vs. funkcja ograniczająca).
+- Poprawna kompozycja akapitu (zasada 4 kroków): Akapit zawiera zdanie tezy cząstkowej (pierwsze zdanie), konkretne odwołanie do tekstu (wesele Macieja i Jagny, śmierć Kuby), analizę środków i znaczeń (realizm, kontrast kompozycyjny) oraz wniosek podsumowujący (ostatnie zdanie).
+- Brak streszczania: Wydarzenia z lektury są przywoływane wyłącznie jako dowody na potwierdzenie postawionej tezy, a nie jako zwykła relacja z fabuły.
+
+drugi, kompletny akapit argumentacyjny, który logicznie łączy się z poprzednim fragmentem i rozwija wątek przyrody oraz sakralizacji pracy w pierwszym tomie Chłopów.
+
+Rozwinięcie – drugi akapit argumentacyjny (funkcja przyrody i sakralizacji pracy)
+
+Równie istotną rolę w kształtowaniu egzystencji mieszkańców Lipiec odgrywa przyroda, która w pierwszym tomie Chłopów nie jest biernym tłem, lecz nadrzędnym regulatorem czasu i sakralną siłą dyktującą rytm ludzkiego życia. Już otwierająca powieść scena jesiennych wykopków ukazuje całkowite podporządkowanie człowieka cyklowi wegetacyjnemu natury. Młodopolski narrator opisuje krajobraz językiem pełnym poetyckich animizacji, synestezji i impresjonistycznej gry świateł, dzięki czemu zwykła, wyczerpująca praca fizyczna zostaje podniesiona do rangi świętego obrzędu. Ziemia jawi się tu jako potężna matka i żywicielka, wymagająca od chłopów bezwzględnego posłuszeństwa oraz nieustannego wysiłku, niezależnie od ich indywidualnych pragnień czy zmęczenia. Nadchodzące jesienne słoty, wiatry i pierwsze przymrozki wymuszają na bohaterach ściśle określoną kolejność działań od kopania ziemniaków, przez siew ozimin, aż po zbiór i szatkowanie kapusty – co nadaje ich życiu przewidywalność i poczucie głębokiego zakorzenienia w odwiecznym porządku świata. Jednocześnie natura bywa siłą bezlitosną, a walka o przetrwanie i posiadanie ziemi napędza najpoważniejsze konflikty w powieści, takie jak spór wsi z dworem o prawa do lasu czy rodzinna rywalizacja między Maciejem a Antkiem Boryną. Przyroda w Jesieni staje się zatem fundamentem ludzkiej tożsamości, który uświęca trud rolnika i nadaje sens jego istnieniu, lecz nie pozwala jednostce wyłamać się spod surowych praw biologii i walki o byt.
+
+Na co warto zwrócić uwagę w tym akapicie?
+- Płynne przejście (spójność tekstu): Rozpoczęcie od słów „Równie istotną rolę...” naturalnie łączy drugi argument z poprzednim akapitem o obyczajowości.
+- Terminologia historycznoliteracka: Zastosowano pojęcia kluczowe dla epoki Młodej Polski (m.in. sakralizacja pracy, impresjonizm, synestezja, animizacja, cykl wegetacyjny), co podnosi wartość merytoryczną pracy.
+- Wiązanie fabuły z tezą: Zamiast opisywać przebieg wykopków czy kłótni Borynów, autor akapitu wykorzystuje te wydarzenia jako argumenty dowodzące dwoistej (uświęcającej i determinującej) roli natury.
+
+trzeci akapit (wykorzystujący jako kontekst Pana Tadeusza Adama Mickiewicza) oraz podsumowujące zakończenie. Razem z poprzednimi częściami tworzą one kompletny, wzorcowy tekst rozprawki maturalnej.
+
+Rozwinięcie – trzeci akapit argumentacyjny (kontekst literacki: Pan Tadeusz)
+
+Podobną zależność między rytmem przyrody, tradycją a życiem wspólnoty dostrzec można w epopei narodowej Pan Tadeusz Adama Mickiewicza, choć ukazana jest ona w odmiennej tonacji estetycznej. W szlacheckim Soplicowie, podobnie jak w reymontowskich Lipcach, czas odmierzany jest wschodem i zachodem słońca, kolejnymi pracami gospodarskimi – takimi jak grzybobranie czy żniwa – oraz uświęconym obyczajem, obejmującym wspólne uczty, polowania i staropolską gościnność. Zarówno u Mickiewicza, jak i u Reymonta natura współgra z działaniami bohaterów, a przywiązanie do ziemi oraz rytuałów buduje silną więź międzypokoleniową i chroni tożsamość gromady przed zewnętrznym zagrożeniem. Zasadnicza różnica polega jednak na sposobie kreacji tego świata: o ile Mickiewicz tworzy wyidealizowaną, baśniową arkadię, w której obyczaj łagodzi spory (czego dowodem jest finałowy polonez jednoczący zwaśnione rody), o tyle Reymont odrzuca idyllę na rzecz brutalnego realizmu i naturalizmu. W Jesieni obyczaj i walka o ziemię nie niwelują konfliktów, lecz obnażają materializm oraz bezwzględność wiejskiej hierarchii, skazując słabsze jednostki – takie jak Jagna czy parobek Kuba – na cierpienie i wykluczenie. Zestawienie obu utworów potwierdza więc, że przyroda i tradycja stanowią fundament zbiorowego ładu, jednak w ujęciu Reymonta porządek ten okupiony jest dramatem pojedynczego człowieka.
+
+Zakończenie (podsumowanie + potwierdzenie tezy)
+
+Podsumowując powyższe rozważania, należy stwierdzić, że w pierwszym tomie Chłopów Władysława Stanisława Reymonta przyroda oraz obyczajowość tworzą nierozerwalny system, który w pełni determinuje ludzką egzystencję. Cykl pór roku i związana z nim praca na roli zostają podniesione do rangi sacrum, nadając codziennemu trudowi głęboki sens, podczas gdy tradycyjne rytuały oraz kalendarz liturgiczny integrują mieszkańców Lipiec i gwarantują trwanie wspólnoty. Jednocześnie jednak ten odwieczny, harmonijny z pozoru ład okazuje się bezlitosny wobec jednostki, odbierając jej prawo do indywidualizmu, wolnego wyboru i osobistego szczęścia na rzecz interesu gromady i majątku. Reymont stworzył tym samym uniwersalny obraz ludzkiego losu, dowodząc, że człowiek zakorzeniony w naturze i tradycji zyskuje poczucie bezpieczeństwa i przynależności, lecz ceną za ten porządek jest pełne podporządkowanie się zbiorowym normom.
+
+Podsumowanie struktury gotowej pracy
+- Objętość: Całość (wstęp + 3 akapity rozwinięcia + zakończenie) liczy około 650–700 słów, co z dużym zapasem spełnia wymagania maturalne (minimum 300 słów na poziomie podstawowym i 400 na rozszerzonym).
+- Spójność: Każdy akapit otwiera wyraźna teza cząstkowa i zamyka wniosek nawiązujący bezpośrednio do głównej tezy ze wstępu.
+
+## Ziemia i hierarchia społeczna w Lipcach
+
+Schemat: Ziemia i hierarchia społeczna w Lipcach
+
+1. ZIEMIA (WARTOŚĆ CENTRALNA)
+	- Wyznacznik statusu:
+		- ilość morgów = pozycja we wsi
+		- brak ziemi = brak praw (wykluczenie)
+	- Źródło konfliktów:
+		- rodzinnych (Boryna vs. Antek o zapis)
+		- klasowych (wieś vs. dwór o las)
+	- Sacrum i praca:
+		- rytm pór roku
+		- praca jako obowiązek niemal religijny
+
+2. HIERARCHIA SPOŁECZNA
+
+| Poziom | Grupa społeczna | Pozycja i rola we wspólnocie |
+| --- | --- | --- |
+| 1. | Elita (bogaci: Boryna, wójt) | Władza i decyzje |
+| 2. | Średniorolni (gospodarze) | Pełnia obyczaju |
+| 3. | Małorolni (biedota) | Zależność ekonomiczna |
+| 4. | Bezrolni (Kuba, Agata) | Margines / przedmiotowość |
+
+3. MECHANIZMY GROMADY (ŁAD)
+	- Kontrola: plotka i opinia publiczna (brak prywatności)
+	- Obyczaj: małżeństwo jako transakcja majątkowa (Boryna + Jagna)
+	- Solidarność: wobec obcych, np. dziedzic (walka o las z dworem)
+
+## Wiejska gromada jako
