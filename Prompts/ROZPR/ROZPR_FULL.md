@@ -5,6 +5,28 @@ total_pages: 18
 
 # Zasady oceniania wypracowania
 
+## Schemat pracy klasowej z lekcji — wskazówki nauczycielki, nie kryteria CKE
+
+Opracowano na podstawie `Recording 1.md` (budowa pracy i przykład porównania) oraz `Recording 2.md` (kontekst i przykłady z „Jesieni”). Najpierw zrealizuj dokładne polecenie, zwłaszcza jeśli wskazuje tom, rodzaj odwołania lub objętość. Poniższe wskazówki uzupełniają kryteria CKE, a nie zmieniają ich punktacji.
+
+1. **Wstęp: minimum cztery zdania.** Pierwsze dwa to refleksja związana wprost z tematem. Następnie krótko wprowadź lekturę i zajmij jednoznaczne stanowisko. Dobra teza odpowiada na całe pytanie, zamiast je powtarzać. Gdy np. przypisujesz obyczajowi funkcję integrującą i ograniczającą, w rozwinięciu wykaż obie.
+2. **Akapit argumentacyjny: cztery kroki.** Zacznij od twierdzenia, które da się uzasadnić (tezy cząstkowej), przywołaj konkretną scenę, wyjaśnij jej znaczenie lub funkcję środka artystycznego i zamknij akapit wnioskiem odnoszącym się do tezy. Przykład: wspólnota nie obejmuje wszystkich jednakową troską → wesele Boryny i Jagny zestawione z umieraniem Kuby → kontrast między zbiorową zabawą a położeniem parobka → wspólny obrzęd nie usuwa nierówności. Wystarczy tyle fabuły, ile potrzeba do analizy.
+3. **Typowe rozwinięcie z lekcji:** dwa akapity o osobnych aspektach problemu na podstawie lektury i trzeci z analizą porównawczą innego utworu. Trzeci akapit nie jest osobnym streszczeniem: nazwij podobieństwo lub różnicę i pokaż, co wynika z porównania. Łącz akapity płynnie. Ten układ jest przykładem, nie wymogiem CKE co do liczby akapitów.
+4. **Kontekst: zwykle trzy zdania.** Wprowadź odniesienie, podaj konkretny przykład i sformułuj wniosek łączący je z argumentem. Np. przy temacie biedy: mechanizm wykluczenia widać też w „Lalce” → podczas spaceru po Powiślu Wokulski dostrzega nędzę mieszkańców → porównanie miejskiej biedy z położeniem parobka w Lipcach pokazuje zależność bezpieczeństwa jednostki od jej pozycji majątkowej także poza wsią. Jeśli „Lalka” jest już drugim głównym utworem, nie licz jej ponownie jako kontekstu. W standardowym poleceniu maturalnym zaplanuj dwa funkcjonalne konteksty; w zadaniu klasowym o innym, wyraźnie określonym zestawie odwołań trzymaj się jego treści.
+5. **Zakończenie:** podobne rozmiarem do wstępu (± jedno zdanie; przy czterech zdaniach we wstępie najlepiej cztery w zakończeniu). Połącz wnioski z argumentów i domknij pracę refleksją potwierdzającą tezę. Nie dodawaj nowego wątku.
+6. **Język i objętość:** na lekcji zalecono co najmniej cztery różne trafne terminy lub precyzyjne określenia w całej pracy, np. „naturalizm”, „kontrast kompozycyjny”, „stylizacja gwarowa”, „sakralizacja pracy”, jeśli pasują do analizy. To wskazówka dotycząca słownictwa; poniższe objaśnienie CKE o co najmniej czterech różnych strukturach składniowych dotyczy czego innego. Minimum na omawianej pracy klasowej to 300 wyrazów; dłuższy przykład przeczytany na lekcji nie wyznacza wymaganej długości.
+
+### Materiał z lekcji o „Chłopach”: jak przełożyć go na argumenty
+
+- Dla tematu o **przyrodzie i obyczajowości** rozdziel to, jak przyroda organizuje pracę (np. wykopki i poetyzacja krajobrazu), od tego, jak obrzędy budują więź i utrwalają hierarchię (np. Zaduszki, oczepiny i kontrast ze śmiercią Kuby). Przy porównaniu z „Panem Tadeuszem” lub „Weselem” wskaż nie tylko wspólny motyw, lecz także różnicę w sposobie ukazania wspólnoty.
+- Dla tematu o **ziemi, władzy i konflikcie pokoleń** zestaw motywacje Macieja i Antka. Maciej broni pozycji i niezależności gospodarza, Antek chce własnej ziemi i samodzielności. Zapis sześciu morgów dla Jagny zaostrza spór rodzinny; nie tłumacz konfliktu wyłącznie różnicą wieku. Dla tematu **wspólnoty i wykluczenia** porównaj zbiorową pracę lub obrzęd z losem Kuby bądź Agaty.
+- Przy temacie o **kształcie artystycznym** nie wyliczaj haseł. Pokaż, jak dany środek działa w konkretnej scenie: naturalizm w przedstawieniu cierpienia Kuby wydobywa cielesność i bezradność parobka, a kontrast kompozycyjny z weselem uwydatnia społeczne osamotnienie. Stylizacja na głos wiejskiego gawędziarza nie oznacza, że narrator jest nazwanym mieszkańcem Lipiec.
+- Gdy temat ogranicza się do **tomu I „Jesień”**, nie przypisuj mu bitwy o las, śmierci Macieja Boryny ani wypędzenia Jagny. Notatki i automatyczne transkrypcje pomagają szukać scen i interpretacji, ale nie są źródłem dosłownych cytatów. Szczegóły sporne sprawdzaj w powieści albo pomijaj.
+
+---
+
+## Kryteria CKE — materiał źródłowy
+
 ## Ogólne zasady oceniania wypracowania
 
 1. Zdający może zrealizować temat w wybranej przez siebie formie wypowiedzi, np.: rozprawka, szkic krytyczny, przemówienie, list otwarty, artykuł, esej, pod warunkiem że będzie to **wypowiedź argumentacyjna** .
