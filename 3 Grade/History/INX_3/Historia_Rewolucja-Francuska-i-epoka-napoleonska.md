@@ -757,7 +757,7 @@ Tekst źródłowy: traktat Świętego Przymierza (początek)
 - Dalej: car Rosji Aleksander I, król Prus Fryderyk Wilhelm III oraz cesarz Austrii, król Czech, Węgier, Franciszek I deklarują, że będą stać na straży porządku; potem jest cały długi tekst.
 - [WAŻNE] Nazwa: traktat zaczyna się od stwierdzenia „w imię Boga wszechmogącego” i jest w nim masa odniesień mówiących, że ten porządek wiedeński to coś, co przez Boga zostało nadane Europie; więc sojusz, który miał pilnować tego porządku, nazywa się Świętym Przymierzem.
 - Największą siłą będzie Rosja, która ma niezliczone zasoby ludnościowe, przede wszystkim wojskowe, i czyste zaplecze (despocja carska); problem ma tylko z Polakami, ale to jej flanka zachodnia.
-- Stopniowo do Świętego Przymierza przystępują kolejne państwa europejskie. Finalnie jest 15 państw w Świętym Przymierzu.
+- Stopniowo do Świętego Przymierza przystępują kolejne państwa europejskie. Finalnie jest 16 państw w Świętym Przymierzu.
 - [WAŻNE] Nie ma trzech państw z Europy:
   1. [WAŻNE] Anglicy: nie mieszają się w to. Są bardziej wolnościowi; interesują się panowaniem na morzach i oceanach, a nie pilnowaniem porządku w Europie.
   2. [WAŻNE] Państwo Kościelne: co może być zaskakujące; może dlatego, że papież nie ma wojska.
